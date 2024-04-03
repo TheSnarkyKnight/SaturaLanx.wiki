@@ -45,3 +45,10 @@ Spikes can be disabled in the config.
 The base damage dealt by spikes can be modified in the config.
 
 ###Leaf Cover
+Leaf cover is a block that mimics natural fallen leaves. It is meant to be used as cover for pits and traps.
+
+Leaf cover doesn't support entities, and will let them fall through as if it wasn't there. Once an entity falls through a leaf cover block, that block is broken.
+
+In order to make leaf cover blocks, the player needs two sticks and two straw. The leaf cover block is crafted by putting the two straw items in the slots above the two sticks.
+
+Leaf cover can be disabled in the config.
