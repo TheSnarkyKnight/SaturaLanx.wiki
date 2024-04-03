@@ -9,9 +9,39 @@ In order to make coloured bricks, the player needs one of the four mineral pigme
 Coloured Bricks can be disabled in the config.
 
 ### Mortared Cobblestone
-Mortared cobblestone are decorative blocks meant to make the usage of cobblestone in builds less complicated. They have the same characteristics as cobblestone blocks, but lack the gravity mechanics. Their texture also features a line of mortar going along the grooves of the cobble.
+Mortared cobblestone is a decorative block meant to make the usage of cobblestone in builds less complicated. There is one for each type of cobblestone in TFC. They have the same characteristics as cobblestone blocks, but lack the gravity mechanics. Their texture also features a line of mortar going along the grooves of the cobble.
 
 In order to make mortared cobblestone, the player needs four rocks and four pieces of mortar. The player then has to put the stone in the corners of the crafting table, and then add the mortar in the slots between the corners, leaving the central slot free.
 
-Mortared Cobblestone can be disabled in the config. 
+Mortared Cobblestone can be disabled in the config.
+
 The (admittedly pretty ugly) mortared texture can also be disabled in the config, in which case the blocks will use the normal cobble texture from TFC.
+
+### Gabion
+Gabions are a defensive block made by filling a wattle basket with cobble. They are meant to be used for building fortifications and reinforcing walls. 
+
+Gabions aren't affected by gravity, however their open-bottom construction makes it so that their contents will simply come falling out if they don't have a solid block underneath. They are moderately blast resistant, and will be replaced by their contents when broken or blown up. There is a gabion version for each type of cobblestone in TFC.
+
+In order to make a gabion, the player needs two blocks of wattle and a block of cobblestone. The player then has to craft the gabion by putting a wattle block on either sides of the cobble block.
+
+Gabions can be disabled in the config.
+
+Gabions' "unwrapping" behaviour can be disabled in the config, in which case the block is simply destroyed when broken or blown up.
+
+Gabions' open bottomed construction can be disabled in the config, in which case an unsupported gabion does not turn into falling cobble, but falls down as itself.
+
+### Spikes
+Spikes are a defensive block made by inserting spikes in a solid block. They are meant as passive defense or as part of traps.
+
+Spikes deal a small amount of continuous damage to entities inside them, and deal damage to falling entities based on their vertical velocity.
+Players standing in spikes can avoid taking damage by sneaking through them.
+
+There are two types of spikes:
+* Wooden spikes can only be set in soil type blocks (gravel, sand, dirt and similar). They have a chance to break when a living entity falls on top of them. In order to make wooden spikes, the player has to craft a stick and a knife to obtain a sharpened stick. Once the player has four sharpened sticks, they can set these in a block by right-clicking the top side of the block.
+* Metal spikes can be set in all solid blocks, though they require the use of a hammer to be set in hard blocks (stone, bricks and similar). They deal double the base damage of wooden spikes, and won't break from an entity falling on top of them. In order to make metal spikes, the player has to forge each spike on an anvil from an iron or steel ingot. Once the player has four metal spikes, they can set these in a block by right-clicking the top side of the block. If the block is made of stone, the player needs to also have an hammer on their hotbar.
+
+Spikes can be disabled in the config.
+
+The base damage dealt by spikes can be modified in the config.
+
+###Leaf Cover
