@@ -11,13 +11,13 @@ Coloured Bricks can be disabled in the config.
 ### Floor Tiles
 Floor tiles are decorative blocks meant to add more colourful options to builds. They exist in blue (lapis), red (hematite), green (malachite) and yellow (limonite) versions. They also provide a tiny (1.05x) speed boost when walked on.
 
-In order to make clay tiles, the player needs to knap clay in the following pattern:
+In order to make clay tiles, the player needs to knap clay in the following pattern (C = solid clay, X = removed clay):
 
 CCXCC
 
 CCXCC
 
-XXXXX   C = solid clay, X = removed clay
+XXXXX
 
 CCXCC
 
