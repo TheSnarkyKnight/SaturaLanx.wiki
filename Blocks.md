@@ -13,8 +13,26 @@ Floor tiles are decorative blocks meant to add more colourful options to builds.
 
 In order to make clay tiles, the player needs to knap clay in the following pattern:
 CCXCC
+
 CCXCC
-XXXXX
+
+XXXXX   C = solid clay, X = removed clay
+
+CCXCC
+
+CCXCC
+
+Each craft makes 4 clay tiles. Clay tiles can be coloured in the same way as coloured bricks. Clay tiles then need to be fired in a kiln, yielding ceramic tiles. To lay ceramic flooring, the player has to follow the road making process up to and including the mortar step, and then right-click the mortared road with at least 4 ceramic tiles in hand. Once this is done, the tile flooring block will take the place of the unfinished road, consuming 4 tiles in the process.
+
+Tile flooring can be disabled in the config.
+
+### Tall Candlesticks
+Tall candlesticks are a decorative light source. There is a tall equivalent to each small candlestick. Compared to small candlesticks, tall candlesticks have slightly longer burn duration and provide slightly more light, but can only be placed on solid ground and cost more material.
+
+To make a tall candlestick, the player has to combine an appropriate number of candles with a tall candle holder of the right material. Tall candle holders can be smithed on an anvil (starting from copper) using a double ingot of metal.
+
+Tall candlesticks can be disabled in the config, and the burn duration and light amplification modifiers configured.
+
 ### Mortared Cobblestone
 Mortared cobblestone is a decorative block meant to make the usage of cobblestone in builds less complicated. There is one for each type of cobblestone in TFC. They have the same characteristics as cobblestone blocks, but lack the gravity mechanics. Their texture also features a line of mortar going along the grooves of the cobble.
 
@@ -24,6 +42,14 @@ Mortared Cobblestone can be disabled in the config.
 
 The (admittedly pretty ugly) mortared texture can also be disabled in the config, in which case the blocks will use the normal cobble texture from TFC.
 
+### Stockade Wall
+Stockade walls are a cheap defensive block, intended to provide a way to quickly build tall walls in areas with abundant access to wood. Once placed they are 4 blocks tall. The top block of the stockade wall is sharpened, and will inflict the same damage as wooden spikes to creatures colliding or walking on top of it, while also (hopefully) preventing spiders from climbing over it.
+
+Stockade walls are crafted by combining 4 wooden spears.
+
+Stockade walls can be disabled in the config.
+While I am aware that stockade refers to the defensive structure made from palisade walls, I chose to use the term stockade to avoid confusion between this block and the palisade added by Bids And Pieces
+
 ### Gabion
 Gabions are a defensive block made by filling a wattle basket with cobble. They are meant to be used for building fortifications and reinforcing walls. 
 
@@ -32,9 +58,7 @@ Gabions aren't affected by gravity, however their open-bottom construction makes
 In order to make a gabion, the player needs two blocks of wattle and a block of cobblestone. The player then has to craft the gabion by putting a wattle block on either sides of the cobble block.
 
 Gabions can be disabled in the config.
-
 Gabions' "unwrapping" behaviour can be disabled in the config, in which case the block is simply destroyed when broken or blown up.
-
 Gabions' open bottomed construction can be disabled in the config, in which case an unsupported gabion does not turn into falling cobble, but falls down as itself.
 
 ### Spikes
