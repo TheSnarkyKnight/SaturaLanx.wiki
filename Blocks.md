@@ -8,6 +8,13 @@ In order to make coloured bricks, the player needs one of the four mineral pigme
 
 Coloured Bricks can be disabled in the config.
 
+### Floor Tiles
+Floor tiles are decorative blocks meant to add more colourful options to builds. They exist in blue (lapis), red (hematite), green (malachite) and yellow (limonite) versions. They also provide a tiny (1.05x) speed boost when walked on.
+
+In order to make clay tiles, the player needs to knap clay in the following pattern:
+CCXCC
+CCXCC
+XXXXX
 ### Mortared Cobblestone
 Mortared cobblestone is a decorative block meant to make the usage of cobblestone in builds less complicated. There is one for each type of cobblestone in TFC. They have the same characteristics as cobblestone blocks, but lack the gravity mechanics. Their texture also features a line of mortar going along the grooves of the cobble.
 
